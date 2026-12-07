@@ -737,3 +737,20 @@ window.CAE_DATA.p4.push(
 {s1:"It's difficult to know what my reaction would have been in that situation.",k:"HOW",s2:"I'm not ___ in that situation.",a:["sure how i would have reacted","sure how i'd have reacted","certain how i would have reacted"],e:"not sure how + would have."},
 {s1:"Do you mind if I come over to see you later?",k:"OBJECTION",s2:"Do you ___ coming over to see you later?",a:["have any objection to my","have any objection to me"],e:"have an objection to + -ING."}
 );
+
+// ===================================================================
+// Dávka 5 (7. 12. 2026): chyby a výrazy z Writingu – proposal P01
+// ===================================================================
+window.CAE_DATA.version = 5;
+window.CAE_DATA.phrases.push(
+["be in good / poor condition","být v dobrém / špatném stavu","col","Most facilities are in good condition, but the track is not.","condition","Ne „in good state“ ani „in poor conditions“.","W"],
+["fall into disrepair","chátrat","idiom","The track has gradually fallen into disrepair.","disrepair","","W"],
+["Not only would it …, but it would also …","nejen že by…, ale také… (inverze)","link","Not only would it look better, but it would also attract students.","Not only would","Po Not only na začátku věty je inverze: Not only WOULD IT, ne „Not only it would“.","W"],
+["I would strongly recommend that …","důrazně doporučuji, aby…","col","I would strongly recommend that the grant be used for the track.","recommend","Typická fráze do proposalu a reportu.","W"],
+["apply to a college / university","přihlásit se na školu","prep","More students would apply to this college.","apply","apply TO a school, apply FOR a job.","W"],
+["attract prospective students","přilákat budoucí studenty","col","A new track could help to attract prospective students.","prospective","","W"],
+["raise sb's profile","zviditelnit, zvýšit prestiž","idiom","Hosting competitions would raise the college's profile.","profile","","W"],
+["long-held ambition / belief","dlouholetá ambice / přesvědčení","col","It would help students fulfil their long-held ambitions.","long-held","Ne „long desired dreams“.","W"],
+["however vs although","avšak vs i když","link","However, this does not apply to the sports areas.","However","However začíná samostatnou větu; although spojuje dvě věty v jednom souvětí.","W"],
+["indirect question word order","slovosled v nepřímé otázce","link","The proposal explains how the grant should be spent.","should","V nepřímé otázce bez inverze: how the grant should be spent.","W"]
+);

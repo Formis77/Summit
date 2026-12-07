@@ -2,7 +2,7 @@
 // Hodnocení podle Cambridge: 4 kritéria po 0–5 bodech (Content, Communicative Achievement,
 // Organisation, Language) = max 20 bodů za jednu práci.
 window.CAE_WRITING = {
-version: 2,
+version: 3,
 
 types: {
 essay: {name:"Essay", part:1,
@@ -233,6 +233,149 @@ essays: [
   }
  ],
  "improved": "In many cities around the world, traffic congestion has become a problem that affects residents' lives on a daily basis. This essay will consider two possible solutions: improving public transport and turning busy streets into pedestrian zones.\n\nPeople generally tend to choose the option that is cheaper and more convenient. If a city invested heavily in its public transport network, introducing more frequent services and lower fares, many residents would be likely to leave their cars at home. However, this would only work if the alternative were genuinely better: a bus that is cheap but unreliable will hardly persuade anyone to give up driving. Provided that the investment is well planned, it could significantly reduce traffic and help to cut emissions.\n\nAnother option is to ban vehicles from the busiest streets and create car-free zones. Once drivers can no longer use these routes as shortcuts, traffic in the centre tends to fall, and the streets become safer and quieter. Local businesses often benefit too, as pedestrians are more likely to stop and shop than people driving past. Nevertheless, unless people are offered another way of getting around, the traffic may simply move to neighbouring streets.\n\nAll things considered, both measures can make a difference, but I believe that investing in public transport would be more effective. Car-free zones only shift the problem elsewhere, whereas good public transport tackles its cause. What is more, a well-used network would eventually generate income which could be put towards other environmentally friendly projects."
+},
+{
+ "id": "W002",
+ "prompt": "P01",
+ "date": "7. 12. 2026",
+ "text": "Proposal\nRenovation of old college track\n\nIntroduction\nThis propose evaluates the possibilities of how should be the student grant spent.\n\nCurrent situation\nAs of right now, many facilities across the college campus are in relatively good state. Although, this does not apply to the sport areas that are in very poor conditions. Especially the forgotten athletics track that has not been used since 1995 because a tornado went through it and left only ruins behind. This track was very popular back in the old days. World championships were held there and many people came from all across the world. This led to enormous prosperity of the area and the college itself. Whereas right now, the school struggles to even get to the top 25 best collages in the state.\n\nBenefits of improvement\nFunding this project would be beneficial almost for everybody. Not only it would make the area look significantly better but it would also enable college sports teams to finally have their own training facility. Additionally, the college would be able to host all kinds of meetings or competitions. Therefore, more students would find another reason for handing in their application for this college specifically. Furthermore, it could function as a great hang out spot for students in between the breaks or as an entertainment.\n\nConclusion\nIt is worth considering this renovation because it would increase the quality of life in every aspect and help the students fulfill their long desired dreams.",
+ "scores": {
+  "content": 3,
+  "ca": 3,
+  "org": 3,
+  "lang": 3
+ },
+ "summary": "12/20, na hranici C1, podobně jako minulá esej. Formu proposalu máš dobře (nadpisy, jasný návrh, přínosy), ale body ti bere vymyšlený příběh o tornádu a mistrovství světa. Pro ředitele působí nevěrohodně a zabírá místo, které chybí na zadání: popis ostatních zařízení a konkrétní návrh, co přesně za peníze udělat. Jazykově se opakují stejné typy chyb jako minule (slovosled, předložky, pravopis).",
+ "comments": {
+  "content": "Zadání má tři body: popsat současná zařízení, navrhnout, co zlepšit, a vysvětlit přínos. Třetí bod máš dobře rozvedený. Popis současného stavu ale skoro celý tvoří vymyšlená historie (tornádo, mistrovství světa, žebříček škol), která pro čtenáře není relevantní. A chybí konkrétní doporučení – co přesně by se za grant udělalo (nový povrch, osvětlení…).",
+  "ca": "Správně volíš formát proposalu s nadpisy a formální tón. Čtenář je ale ředitel školy a přehnané detaily (ruiny, enormous prosperity, fulfill their long desired dreams) proposal shazují – zní to spíš jako příběh než věcný návrh. Několik neformálních výrazů (as of right now, hang out spot) do proposalu nepatří.",
+  "org": "Nadpisy a odstavce jsou logické a v části o přínosech máš pěkné spojovací výrazy (Not only … but also, Additionally, Therefore, Furthermore). Ale Although a Whereas používáš jako samostatné spojky na začátku věty, což vytváří neúplné věty. Chybí samostatná část s doporučeními (Recommendations).",
+  "lang": "Dobré pokusy o C1 strukturu (Not only … but also, podmínky s would). Hodně chyb ale ruší dojem: slovosled v nepřímé otázce (how should be the grant spent), chybějící inverze po Not only, propose místo proposal, collages místo colleges, předložky (beneficial almost for everybody, application for), několik neúplných vět začínajících Especially / Whereas."
+ },
+ "good": [
+  "Správný formát proposalu: nadpis a nadpisy částí.",
+  "Jasně zvolená jedna konkrétní investice – to je u proposalu správně.",
+  "Část o přínosech je nejsilnější: několik různých výhod a dobré spojovací výrazy.",
+  "Rozsah 243 slov je v pořádku."
+ ],
+ "fix": [
+  {
+   "orig": "This propose evaluates",
+   "fix": "This proposal evaluates / The aim of this proposal is to …",
+   "why": "propose je sloveso, podstatné jméno je proposal."
+  },
+  {
+   "orig": "how should be the student grant spent",
+   "fix": "how the student grant should be spent",
+   "why": "V nepřímé otázce je normální slovosled (podmět + sloveso), žádná inverze."
+  },
+  {
+   "orig": "As of right now",
+   "fix": "At present / Currently",
+   "why": "As of right now je hovorové."
+  },
+  {
+   "orig": "in relatively good state",
+   "fix": "in relatively good condition",
+   "why": "Kolokace: be in good / poor condition (jednotné číslo, bez členu)."
+  },
+  {
+   "orig": "Although, this does not apply …",
+   "fix": "However, this does not apply …",
+   "why": "Although je spojka uvnitř souvětí. Na začátek samostatné věty patří However."
+  },
+  {
+   "orig": "Especially the forgotten athletics track that has not been used …",
+   "fix": "This is especially true of the athletics track, which has not been used …",
+   "why": "Věta bez slovesa. A před doplňující informací po čárce which."
+  },
+  {
+   "orig": "Whereas right now, the school struggles …",
+   "fix": "Today, by contrast, the college struggles …",
+   "why": "Whereas spojuje dvě věty v jednom souvětí, nemůže stát samo."
+  },
+  {
+   "orig": "top 25 best collages",
+   "fix": "the top 25 colleges",
+   "why": "Pravopis: college (škola), collage (koláž). A top a best dohromady je zbytečné."
+  },
+  {
+   "orig": "beneficial almost for everybody",
+   "fix": "beneficial for almost everybody",
+   "why": "almost patří přímo před slovo, které upřesňuje."
+  },
+  {
+   "orig": "Not only it would make",
+   "fix": "Not only would it make",
+   "why": "Po Not only na začátku věty je inverze – typická C1 struktura, kterou zkoušející hledá."
+  },
+  {
+   "orig": "handing in their application for this college",
+   "fix": "applying to this college",
+   "why": "apply to a college / submit an application to."
+  },
+  {
+   "orig": "a great hang out spot … in between the breaks or as an entertainment",
+   "fix": "a place to relax between lectures or for leisure",
+   "why": "hang out spot je hovorové; entertainment je nepočitatelné, bez an."
+  },
+  {
+   "orig": "fulfill their long desired dreams",
+   "fix": "fulfil their long-held ambitions",
+   "why": "long-held je ustálená kolokace. Britsky fulfil s jedním l."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "be in good / poor condition",
+   "cz": "být v dobrém / špatném stavu",
+   "ex": "The track is in poor condition.",
+   "key": "condition"
+  },
+  {
+   "en": "fall into disrepair",
+   "cz": "chátrat",
+   "ex": "The track has gradually fallen into disrepair.",
+   "key": "disrepair"
+  },
+  {
+   "en": "Not only would it …, but it would also …",
+   "cz": "nejen že by …, ale také …",
+   "ex": "Not only would it look better, but it would also attract students.",
+   "key": "would"
+  },
+  {
+   "en": "I would strongly recommend that …",
+   "cz": "důrazně doporučuji, aby …",
+   "ex": "I would strongly recommend that the grant be used for the track.",
+   "key": "recommend"
+  },
+  {
+   "en": "apply to a college",
+   "cz": "přihlásit se na školu",
+   "ex": "More students would apply to this college.",
+   "key": "apply"
+  },
+  {
+   "en": "attract prospective students",
+   "cz": "přilákat budoucí studenty",
+   "ex": "A new track could help to attract prospective students.",
+   "key": "prospective"
+  },
+  {
+   "en": "raise sb's profile",
+   "cz": "zvýšit prestiž, zviditelnit",
+   "ex": "Hosting competitions would raise the college's profile.",
+   "key": "profile"
+  },
+  {
+   "en": "long-held ambition",
+   "cz": "dlouholetý sen, ambice",
+   "ex": "It would help students fulfil their long-held ambitions.",
+   "key": "long-held"
+  }
+ ],
+ "improved": "Proposal: Renovating the college athletics track\n\nIntroduction\nThe aim of this proposal is to suggest how the recent student grant could best be spent and to explain how students would benefit.\n\nCurrent situation\nOn the whole, the facilities on campus are in good condition. The library was modernised recently and the computer rooms are well equipped. However, the same cannot be said of the outdoor sports areas. The athletics track, in particular, has been out of use for several years after it was badly damaged in a storm, and it has gradually fallen into disrepair. As a result, the college athletics team has to travel to a stadium in the next town to train, which costs both time and money.\n\nRecommendations\nI would strongly recommend that the grant be used to resurface the track and to install floodlights, so that it could also be used on winter evenings. A small storage room for equipment would be a useful addition.\n\nBenefits for students\nNot only would this give our sports teams a training facility of their own, but it would also allow the college to host inter-school competitions. This would raise the college's profile and could help to attract prospective students. Moreover, the track would be open to everyone, offering students a place to exercise or simply relax between lectures, which would benefit their health and wellbeing.\n\nConclusion\nRenovating the track would be a relatively low-cost investment with lasting benefits for a large number of students. I am therefore convinced that it would be the best use of the grant."
 }
 ]
 };
