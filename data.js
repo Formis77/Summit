@@ -754,3 +754,20 @@ window.CAE_DATA.phrases.push(
 ["however vs although","avšak vs i když","link","However, this does not apply to the sports areas.","However","However začíná samostatnou větu; although spojuje dvě věty v jednom souvětí.","W"],
 ["indirect question word order","slovosled v nepřímé otázce","link","The proposal explains how the grant should be spent.","should","V nepřímé otázce bez inverze: how the grant should be spent.","W"]
 );
+
+// ===================================================================
+// Dávka 6 (8. 12. 2026): chyby a výrazy z Writingu – letter L01
+// ===================================================================
+window.CAE_DATA.version = 6;
+window.CAE_DATA.phrases.push(
+["plan to do sth","plán něco udělat","prep","I am writing about the council's plan to close the centre.","plan","plan TO do, ne „plan of doing“.","W"],
+["turn sth into sth","přeměnit na","pv","The council wants to turn the site into a car park.","turn","","W"],
+["popular among","oblíbený mezi","prep","The centre is hugely popular among young people.","among","among = mezi více lidmi; between = mezi dvěma.","W"],
+["put sth on the map","proslavit, zviditelnit","idiom","The competitions have put our town on the map.","map","","W"],
+["have serious consequences","mít vážné následky","col","Closing the centre would have serious consequences.","consequences","tremendous je spíš kladné – pro negativní dopad serious / severe.","W"],
+["be left with nowhere to …","nemít kde …","idiom","Young people would be left with nowhere to exercise.","nowhere","","W"],
+["deprive sb of sth","připravit někoho o","prep","It would deprive young people of a place that matters to them.","deprive","deprive sb OF sth.","W"],
+["I urge sb to …","naléhavě vyzývám, aby…","col","I urge the council to reconsider its decision.","urge","Silný závěr dopisu do novin nebo na úřad.","W"],
+["at the same time","zároveň","link","It would solve the parking problem and keep the centre open at the same time.","same","AT the same time, ne „in the same time“.","W"],
+["I look forward to hearing from you","těším se na vaši odpověď","col","I look forward to hearing from you.","forward","Po to následuje -ING (hearing).","W"]
+);

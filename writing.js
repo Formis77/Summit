@@ -2,7 +2,7 @@
 // Hodnocení podle Cambridge: 4 kritéria po 0–5 bodech (Content, Communicative Achievement,
 // Organisation, Language) = max 20 bodů za jednu práci.
 window.CAE_WRITING = {
-version: 3,
+version: 4,
 
 types: {
 essay: {name:"Essay", part:1,
@@ -376,6 +376,144 @@ essays: [
   }
  ],
  "improved": "Proposal: Renovating the college athletics track\n\nIntroduction\nThe aim of this proposal is to suggest how the recent student grant could best be spent and to explain how students would benefit.\n\nCurrent situation\nOn the whole, the facilities on campus are in good condition. The library was modernised recently and the computer rooms are well equipped. However, the same cannot be said of the outdoor sports areas. The athletics track, in particular, has been out of use for several years after it was badly damaged in a storm, and it has gradually fallen into disrepair. As a result, the college athletics team has to travel to a stadium in the next town to train, which costs both time and money.\n\nRecommendations\nI would strongly recommend that the grant be used to resurface the track and to install floodlights, so that it could also be used on winter evenings. A small storage room for equipment would be a useful addition.\n\nBenefits for students\nNot only would this give our sports teams a training facility of their own, but it would also allow the college to host inter-school competitions. This would raise the college's profile and could help to attract prospective students. Moreover, the track would be open to everyone, offering students a place to exercise or simply relax between lectures, which would benefit their health and wellbeing.\n\nConclusion\nRenovating the track would be a relatively low-cost investment with lasting benefits for a large number of students. I am therefore convinced that it would be the best use of the grant."
+},
+{
+ "id": "W003",
+ "prompt": "L01",
+ "date": "8. 12. 2026",
+ "text": "Dear Sir or Madam,\n\nI am writing to express my opinion on the plan of closing the local sports centre and rebuilding it into a parking spot. I will go over the relationship between this facility and locals, the consequences of closure and a possible solution.\n\nThis centre has been active for over two decades now. Not only it has been used by many professional athletes but it has been also popular between the new generation. Kids are spending their afternoons running across the athletics track and enjoying the time with their friends. Furthermore, it is also a place where many races and competitions are held in, which is one of many reasons why people even know about this area.\n\nThe results of closing it down may be tremendous. Because it is the only sports centre in the whole town, many people would be complaining about the lack of sports facilities. Additionally, kids would lose their only playground. This may result in them staying at home and therefore not having a reason why to move their body.\n\nThe best way of handling this situation is building an underground parking lot that would be located just under the sports centre. This elegant solution would make a compromise between building a car park and closing the facility. Additionally, there would be finally enough parking spaces to handle the overcrowded competitions and when bad weather comes, the cars would be protected by the roof.\n\nIn conclusion, by spending money on the underground car park, we are solving a parking problem while keeping the youth sports centre in function in the same time. I am looking forward to hearing from you.\n\nYours faithfully,\nOndřej Forman",
+ "scores": {
+  "content": 4,
+  "ca": 3,
+  "org": 4,
+  "lang": 3
+ },
+ "summary": "14/20 – zatím tvůj nejlepší writing a už jasně na úrovni C1. Pokryl jsi všechny tři body zadání a řešení s podzemním parkovištěm je chytré a věrohodné. Struktura dopisu je přehledná. Body ti teď bere hlavně jazyk: opakuje se chybějící inverze po Not only (stejně jako minule) a pár nepřesných slov a předložek. Text je s 281 slovy trochu delší, než je potřeba – za překročení se body přímo nestrhávají, ale delší text znamená víc prostoru pro chyby.",
+ "comments": {
+  "content": "Všechny tři body zadání jsou pokryté a rozvedené: co centrum znamená pro mladé, co by způsobilo zavření a alternativa. Řešení je realistické a dobře zdůvodněné (kompromis, místa při závodech, ochrana před počasím). Úvodní odstavec by mohl být kratší.",
+  "ca": "Formální dopis máš správně: Dear Sir or Madam … Yours faithfully, účel hned v první větě. Dopis do novin by ale měl víc přesvědčovat – chybí apel na čtenáře nebo radnici (I urge the council to …). Několik výrazů je moc hovorových pro formální dopis: Kids, move their body, go over.",
+  "org": "Jasná struktura: úvod, jeden odstavec na každý bod zadání a závěr. Spojovací výrazy jsou v pořádku (Furthermore, Additionally, In conclusion), jen Additionally se opakuje dvakrát. Zkus místo nich Moreover, What is more, On top of that.",
+  "lang": "Dobré pokusy o C1 (Not only … but, This may result in, elegant solution). Chyby: znovu chybí inverze po Not only, předložky (popular between, held in), průběhový čas tam, kde jde o zvyk (Kids are spending), špatná slova (results may be tremendous, rebuilding it into a parking spot, in function in the same time) a slovosled (there would be finally)."
+ },
+ "good": [
+  "Všechny tři body zadání jsou pokryté a každý má vlastní odstavec.",
+  "Chytrá a věrohodná alternativa – podzemní parkoviště jako kompromis.",
+  "Správné formální konvence dopisu: oslovení, účel na začátku, Yours faithfully.",
+  "Oproti minulým pracím méně vymýšlení a víc věcných argumentů – přesně tak."
+ ],
+ "fix": [
+  {
+   "orig": "the plan of closing the local sports centre",
+   "fix": "the plan to close the local sports centre",
+   "why": "plan TO do sth."
+  },
+  {
+   "orig": "rebuilding it into a parking spot",
+   "fix": "turning it into a car park",
+   "why": "turn sth into sth; parking spot je jedno místo pro auto, celé parkoviště je car park."
+  },
+  {
+   "orig": "I will go over …",
+   "fix": "I would like to explain …",
+   "why": "go over je hovorové; ve formálním dopise neohlašuj obsah jako v eseji."
+  },
+  {
+   "orig": "Not only it has been used … but it has been also popular",
+   "fix": "Not only has it been used …, but it has also been popular",
+   "why": "Inverze po Not only (už podruhé!) a also stojí před příčestím: has also been."
+  },
+  {
+   "orig": "popular between the new generation",
+   "fix": "popular among young people",
+   "why": "among = mezi (víc lidí); between = mezi dvěma."
+  },
+  {
+   "orig": "Kids are spending their afternoons",
+   "fix": "Children spend their afternoons",
+   "why": "Opakovaný zvyk = prostý přítomný čas. Kids je hovorové."
+  },
+  {
+   "orig": "where many races … are held in",
+   "fix": "where many races … are held",
+   "why": "where už v sobě předložku obsahuje, in je navíc."
+  },
+  {
+   "orig": "The results of closing it down may be tremendous.",
+   "fix": "Closing it down would have serious consequences.",
+   "why": "tremendous je spíš pozitivní (obrovský, skvělý); pro negativní dopad serious / severe consequences."
+  },
+  {
+   "orig": "not having a reason why to move their body",
+   "fix": "having no reason to exercise",
+   "why": "a reason to do sth; move their body zní doslovně přeloženě."
+  },
+  {
+   "orig": "there would be finally enough parking spaces",
+   "fix": "there would finally be enough parking spaces",
+   "why": "Příslovce finally patří mezi would a be."
+  },
+  {
+   "orig": "keeping the youth sports centre in function in the same time",
+   "fix": "keeping the sports centre open at the same time",
+   "why": "at the same time; in function není anglicky – open / in operation."
+  },
+  {
+   "orig": "I am looking forward to hearing from you.",
+   "fix": "I look forward to hearing from you.",
+   "why": "Ve formálním dopise je běžnější prostý tvar."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "plan to do sth",
+   "cz": "plán (udělat něco)",
+   "ex": "I am writing about the council's plan to close the centre.",
+   "key": "plan"
+  },
+  {
+   "en": "turn sth into sth",
+   "cz": "přeměnit na",
+   "ex": "They want to turn the site into a car park.",
+   "key": "turn"
+  },
+  {
+   "en": "popular among",
+   "cz": "oblíbený mezi",
+   "ex": "The centre is popular among young people.",
+   "key": "among"
+  },
+  {
+   "en": "put sth on the map",
+   "cz": "proslavit, zviditelnit",
+   "ex": "The competitions have put our town on the map.",
+   "key": "map"
+  },
+  {
+   "en": "have serious consequences",
+   "cz": "mít vážné následky",
+   "ex": "Closing it would have serious consequences.",
+   "key": "consequences"
+  },
+  {
+   "en": "be left with nowhere to …",
+   "cz": "nemít kde …",
+   "ex": "Young people would be left with nowhere to exercise.",
+   "key": "nowhere"
+  },
+  {
+   "en": "deprive sb of sth",
+   "cz": "připravit někoho o",
+   "ex": "It would deprive young people of a place that matters to them.",
+   "key": "deprive"
+  },
+  {
+   "en": "I urge the council to …",
+   "cz": "naléhavě vyzývám radnici, aby…",
+   "ex": "I urge the council to reconsider its decision.",
+   "key": "urge"
+  }
+ ],
+ "improved": "Dear Sir or Madam,\n\nI am writing to express my concern about the council's plan to close the town's youth sports centre and turn the site into a car park. I would like to explain what the centre means to young people here, what its closure would lead to, and how the problem could be solved.\n\nFor over twenty years, the centre has been at the heart of our community. Not only has it been used by professional athletes, but it has also become hugely popular among young people. On any weekday afternoon, you can see children running around the athletics track or training with their friends. It also hosts regional races and competitions, which have put our town on the map.\n\nClosing it would have serious consequences. As it is the only sports facility in town, young people would be left with nowhere to exercise or simply spend time together. Many of them would end up staying at home in front of a screen, which can hardly be good for their health.\n\nThere is, however, an alternative. The council could build an underground car park beneath the centre. This would provide the parking spaces the town clearly needs, particularly during busy competitions, while allowing the centre to remain open. It would also protect cars from bad weather.\n\nI sincerely hope the council will reconsider its decision. By choosing this compromise, it could solve the parking problem without depriving young people of a place that matters so much to them.\n\nYours faithfully,\nOndřej Forman"
 }
 ]
 };
