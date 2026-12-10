@@ -298,3 +298,301 @@ gaps:[
 {w:"SATISFY",a:["satisfaction"],e:"customer satisfaction."}]}
 ]
 };
+
+// ===================================================================
+// Dávka 2 (10. 12. 2026): dalších 24 textů
+// ===================================================================
+window.CAE_TEXTS.version = 2;
+window.CAE_TEXTS.p1.push(
+{id:"nomad-villages",title:"Villages saved by laptops",
+text:"Across Europe, small villages that were slowly {} out are being given a new lease of life by remote workers. With nothing more than a laptop and a reliable internet connection, these newcomers can work from anywhere, and many are {} for quiet mountain settings over crowded cities. Local authorities have been quick to {} in on the trend, offering grants to anyone willing to renovate an abandoned house. The arrival of young families has {} new life into village schools, some of which had been on the {} of closing. Not everyone is pleased, however. Some long-term residents complain that house prices have risen beyond their {}. Striking the right {} between welcoming newcomers and protecting the community will be no {} feat.",
+gaps:[
+{o:["dying","passing","ending","closing"],e:"die out = vymírat."},
+{o:["opting","deciding","selecting","preferring"],e:"opt for = zvolit. prefer se pojí bez for."},
+{o:["cash","bank","pay","profit"],e:"cash in on = vydělat na, využít."},
+{o:["breathed","blown","sighed","puffed"],e:"breathe new life into = vdechnout nový život."},
+{o:["verge","border","rim","margin"],e:"on the verge of = na pokraji."},
+{o:["means","funds","wealth","income"],e:"beyond their means = nad jejich finanční možnosti."},
+{o:["balance","measure","weight","scale"],e:"strike the right balance."},
+{o:["mean","poor","low","weak"],e:"no mean feat = žádná maličkost."}]},
+
+{id:"citizen-science",title:"Science for everyone",
+text:"Thanks to smartphones, ordinary people are now {} a valuable contribution to scientific research. In so-called citizen science projects, volunteers count birds, photograph insects or record the night sky, and then {} their observations to researchers. The sheer amount of data gathered in this way would be impossible for professional scientists to {} on their own. Some volunteers have even made genuine discoveries, {} new species of insects and previously unknown planets. Critics have {} concerns about the reliability of data collected by amateurs. Yet studies show that, with proper training and checks, its quality is {} to that of data produced by experts. Perhaps the greatest benefit, though, is that taking part {} people's understanding of how science works and {} a lifelong interest in the natural world.",
+gaps:[
+{o:["making","doing","giving","playing"],e:"make a contribution to."},
+{o:["submit","admit","commit","permit"],e:"submit = předložit, odevzdat."},
+{o:["compile","comply","comprise","compete"],e:"compile data = shromáždit, sestavit."},
+{o:["including","containing","involving","consisting"],e:"including = včetně (výčet)."},
+{o:["raised","lifted","put","set"],e:"raise concerns = vznést obavy."},
+{o:["comparable","compatible","comparative","competitive"],e:"comparable to = srovnatelný s."},
+{o:["deepens","thickens","raises","lifts"],e:"deepen understanding = prohloubit porozumění."},
+{o:["sparks","lights","burns","flames"],e:"spark an interest = podnítit zájem."}]},
+
+{id:"naps",title:"In praise of the nap",
+text:"In many workplaces, sleeping on the job is {} as a sign of laziness. Yet a growing body of research suggests that a short afternoon nap can {} wonders for both mood and performance. In one study, pilots who were allowed a brief rest during long flights were significantly more alert and far less {} to make mistakes. The key, experts say, is to keep naps short. Sleeping for more than half an hour can leave you feeling {}, as the body enters a deeper stage of sleep. Some companies have {} the idea enthusiastically and installed 'nap pods' where staff can recharge their batteries. Sceptics argue that the practice is open to {}. It is worth bearing in {}, too, that napping is no {} for a good night's sleep.",
+gaps:[
+{o:["regarded","thought","believed","deemed"],e:"be regarded as = být považován za. deem se pojí bez as."},
+{o:["do","make","have","give"],e:"do wonders for = dělat zázraky."},
+{o:["likely","possible","probable","potential"],e:"be likely to do. possible / probable se s osobou a infinitivem nepojí."},
+{o:["groggy","drowsing","dozing","napping"],e:"groggy = omámený, rozespalý."},
+{o:["embraced","hugged","gripped","clasped"],e:"embrace an idea = nadšeně přijmout."},
+{o:["abuse","harm","injury","damage"],e:"open to abuse = lze zneužít."},
+{o:["mind","head","thought","memory"],e:"bear in mind."},
+{o:["substitute","exchange","swap","change"],e:"no substitute for = nic nenahradí."}]},
+
+{id:"rewilding",title:"Letting nature take over",
+text:"Rewilding is an approach to conservation that {} on letting nature take care of itself. Rather than managing every hectare of land, conservationists step back and allow natural processes to {} their course. In some cases, this involves reintroducing animals that have long been {} from an area, such as beavers or wolves. The results can be {}: beavers, for example, build dams that slow the flow of water and reduce the risk of floods downstream. Farmers, however, are not always {} of the idea, fearing that predators will attack their livestock. To {} these fears, some projects offer compensation for any animals that are lost. Supporters believe rewilding could play a {} part in reversing the loss of wildlife, and the movement is certainly gaining {} across Europe.",
+gaps:[
+{o:["centres","bases","founds","grounds"],e:"centre on = soustředit se na."},
+{o:["take","make","hold","keep"],e:"take its / their course = proběhnout přirozeně."},
+{o:["absent","abandoned","deserted","empty"],e:"absent from = chybějící v."},
+{o:["striking","beating","hitting","knocking"],e:"striking = pozoruhodný."},
+{o:["fond","keen","eager","glad"],e:"fond of. keen ON, eager FOR."},
+{o:["allay","ally","alloy","alley"],e:"allay fears = rozptýlit obavy."},
+{o:["vital","lively","living","vivid"],e:"play a vital part = hrát zásadní roli."},
+{o:["momentum","motion","movement","motive"],e:"gain momentum = nabírat na síle."}]},
+
+{id:"audiobooks",title:"Is listening the new reading?",
+text:"Audiobooks have {} a remarkable surge in popularity over the past decade. Busy commuters, in particular, have {} to them as a way of using time that would otherwise be wasted. Purists, however, have long {} that listening to a book is not 'real' reading. Recent studies {} to suggest otherwise, finding that comprehension is broadly similar whether a story is read or heard. That said, listeners are more {} to lose concentration, especially when they are doing something else at the same time. A skilled narrator can also make a huge {}, bringing characters to life in a way few readers could. Whatever one's {} on the matter, audiobooks seem to be here to {}.",
+gaps:[
+{o:["enjoyed","gained","won","earned"],e:"enjoy a surge in popularity."},
+{o:["turned","run","moved","headed"],e:"turn to sth = obrátit se k, začít používat."},
+{o:["maintained","sustained","retained","contained"],e:"maintain that = tvrdit, že."},
+{o:["appear","look","show","sound"],e:"appear to = zdá se, že."},
+{o:["apt","fit","ready","due"],e:"be apt to do = mít sklon."},
+{o:["difference","contrast","distinction","variety"],e:"make a difference."},
+{o:["views","sights","looks","glances"],e:"one's views on = názory na."},
+{o:["stay","last","keep","remain"],e:"be here to stay = zůstat natrvalo."}]},
+
+{id:"board-games",title:"The comeback of the board game",
+text:"In an age of smartphones and streaming, one might expect traditional board games to have {} into obscurity. In fact, the opposite is true. Sales have {} in recent years, and board game cafés have sprung up in cities around the world. Part of the {} lies in the chance to spend time with friends face to face, away from screens. Modern games have also come a long {} since the days of simple dice and counters. Some have even been {} on crowdfunding platforms, where fans pledge money to help bring a new game to {}. Psychologists point out that playing games can {} skills such as planning, negotiation and coping with defeat. It seems that, when it {} to entertainment, older is not necessarily worse.",
+gaps:[
+{o:["faded","dimmed","paled","dulled"],e:"fade into obscurity = upadnout v zapomnění."},
+{o:["soared","flown","lifted","raised"],e:"soar = vyletět nahoru (o číslech)."},
+{o:["appeal","call","plea","claim"],e:"appeal = přitažlivost."},
+{o:["way","road","path","route"],e:"come a long way = urazit dlouhou cestu, hodně se zlepšit."},
+{o:["launched","thrown","fired","cast"],e:"launch = spustit (projekt)."},
+{o:["market","shop","store","sale"],e:"bring to market = uvést na trh."},
+{o:["hone","honour","hover","host"],e:"hone skills = vybrousit dovednosti."},
+{o:["comes","goes","gets","turns"],e:"when it comes to = pokud jde o."}]},
+
+{id:"ghost-kitchens",title:"Restaurants with no tables",
+text:"The rise of food delivery apps has {} birth to a new kind of restaurant: the 'ghost kitchen'. These businesses have no dining room and no waiters; they exist {} to cook meals for delivery. Because they can be set up in cheap industrial units, their running costs are a {} of those of a traditional restaurant. Several brands may operate out of the same kitchen, each with its own name and menu, and customers are often {} unaware that their burger and their curry were cooked side by side. Critics argue that the model {} traditional restaurants. Questions have also {} about working conditions and hygiene. Nevertheless, the sector shows no {} of slowing down, and even established chains are opening ghost kitchens to keep {} with demand.",
+gaps:[
+{o:["given","made","brought","put"],e:"give birth to = dát vzniknout."},
+{o:["solely","lonely","singly","barely"],e:"solely = výhradně."},
+{o:["fraction","fragment","particle","splinter"],e:"a fraction of = zlomek."},
+{o:["blissfully","cheerfully","gleefully","merrily"],e:"blissfully unaware = vůbec netušící."},
+{o:["undermines","underlines","underwrites","undergoes"],e:"undermine = podkopávat."},
+{o:["arisen","risen","raised","rose"],e:"questions have arisen = vyvstaly otázky. raise potřebuje předmět."},
+{o:["sign","signal","mark","hint"],e:"show no sign of = nevykazovat známky."},
+{o:["up","on","in","at"],e:"keep up with = držet krok s."}]},
+
+{id:"horror",title:"Why we enjoy being scared",
+text:"Why would anyone pay to be frightened? For psychologists, the reason horror films {} to so many people has long been something of a puzzle. One theory is that they allow us to experience fear in a {} environment. We know that we are not in real danger, so we can enjoy the {} of adrenaline without any of the risks. Research also suggests that people who regularly watch horror films may be better {} to cope with stressful situations. During the pandemic, horror fans reported {} lower levels of anxiety than other people. Of course, horror is not to {} taste. For some viewers, the sense of dread {} long after the credits have rolled. As with most things, it is a matter of knowing your own {}.",
+gaps:[
+{o:["appeal","charm","delight","entice"],e:"appeal to sb = lákat někoho."},
+{o:["controlled","restrained","restricted","confined"],e:"a controlled environment = bezpečné, kontrolované prostředí."},
+{o:["rush","run","race","dash"],e:"a rush of adrenaline = nával adrenalinu."},
+{o:["equipped","fitted","supplied","provided"],e:"be better equipped to cope = být lépe vybaven."},
+{o:["noticeably","noticeable","noted","noting"],e:"Před přídavným jménem lower musí být příslovce."},
+{o:["everyone's","anyone's","someone's","no one's"],e:"not to everyone's taste = není pro každého."},
+{o:["lingers","delays","waits","rests"],e:"linger = přetrvávat."},
+{o:["limits","borders","edges","ends"],e:"know your own limits."}]}
+);
+
+window.CAE_TEXTS.p2.push(
+{id:"tour-1903",title:"The first Tour de France",
+text:"The very first Tour de France, held in 1903, bore little resemblance {} the race we know today. It was organised by a newspaper in {} attempt to boost its sales. The stages were so long that riders often had to cycle through the night, and {} of them were allowed to receive help from others. {} the hardships, sixty cyclists took part, although only twenty-one reached the finish. The following year's race was marred by cheating: some riders were accused of taking trains. So serious {} the scandal that the organisers almost abandoned the event altogether. Had they done {}, one of the world's most famous races would never have existed. Today, the Tour attracts millions of spectators, many of {} wait for hours just to see the riders flash {}.",
+gaps:[
+{a:["to"],e:"bear resemblance to = podobat se."},
+{a:["an"],e:"in an attempt to."},
+{a:["none"],e:"none of them = nikdo z nich."},
+{a:["despite"],e:"Despite + podstatné jméno."},
+{a:["was"],e:"So serious was the scandal that = inverze po So + přídavné jméno."},
+{a:["so"],e:"Had they done so = kdyby to udělali."},
+{a:["whom"],e:"many of whom = z nichž mnozí (o lidech)."},
+{a:["past","by"],e:"flash past / by = prosvištět kolem."}]},
+
+{id:"talking-plants",title:"Do plants like to chat?",
+text:"Many gardeners swear that talking to their plants helps them grow. Scientists have traditionally dismissed the idea, but there may be more to it {} meets the eye. In one experiment, tomato plants {} were exposed to recordings of human voices grew slightly faster than those grown in silence. Researchers believe this may have less to do with words {} with vibrations, which plants appear to detect. It is also possible that gardeners who talk to their plants simply pay more attention to {}, noticing problems sooner. {} the explanation, the effect seems to be small. Even so, there is no harm in having a chat with your geraniums – if nothing {}, it might lift your own mood. After {}, gardening is supposed to be good for the mind as well {} the body.",
+gaps:[
+{a:["than"],e:"more to it than meets the eye = víc, než se zdá."},
+{a:["that","which"],e:"Vztažné zájmeno."},
+{a:["than"],e:"less to do with X than with Y."},
+{a:["them"],e:"pay attention to them."},
+{a:["whatever"],e:"Whatever the explanation = ať je vysvětlení jakékoli."},
+{a:["else"],e:"if nothing else = přinejmenším."},
+{a:["all"],e:"After all = koneckonců."},
+{a:["as"],e:"as well as."}]},
+
+{id:"drachten",title:"The town without traffic lights",
+text:"In 2003, the Dutch town of Drachten did something {} seemed completely mad: it removed most of its traffic lights and road signs. {} only did the number of accidents fall, but traffic also began to flow more smoothly. The idea behind the experiment was simple. When drivers are told exactly what to do, they stop paying attention. Take away the rules, and they have no choice {} to make eye contact with other road users. Critics warned that the scheme would end {} disaster. {}, the results proved them wrong. What works in a small town may not work in a busy capital, where drivers are less willing to give way {} one another. Even {}, the experiment has made planners rethink the role of signs. {} we need is not always more rules, but more trust.",
+gaps:[
+{a:["that","which"],e:"something that = něco, co."},
+{a:["not"],e:"Not only did … – inverze po Not only!"},
+{a:["but"],e:"have no choice but to = nezbývá než."},
+{a:["in"],e:"end in disaster = skončit katastrofou."},
+{a:["however","nevertheless","nonetheless"],e:"However na začátku samostatné věty (ne although)."},
+{a:["to"],e:"give way to = dát přednost."},
+{a:["so"],e:"Even so = i tak."},
+{a:["what"],e:"What we need is … = To, co potřebujeme, je…"}]},
+
+{id:"city-bees",title:"Bees in the city",
+text:"Over the past few decades, bee populations have fallen sharply, {} to the use of pesticides and the loss of wild flowers. Surprisingly, cities may now offer bees a safer home {} the countryside. Parks, gardens and balconies provide a wide variety of flowers, and urban areas tend to be free {} the chemicals used on farms. {} a result, urban beekeeping has become increasingly popular. Restaurants keep hives on their roofs, and some office blocks even produce {} own honey. Experts warn, however, that too many hives in one area could do more harm {} good, as honeybees compete with wild species for food. {} we all planted a few bee-friendly flowers on our windowsills, it would make a real difference. It is a small step, but one {} anyone can take.",
+gaps:[
+{a:["due","owing"],e:"due / owing to = kvůli."},
+{a:["than"],e:"safer than."},
+{a:["from"],e:"free from / of."},
+{a:["as"],e:"As a result."},
+{a:["their"],e:"their own."},
+{a:["than"],e:"do more harm than good."},
+{a:["if"],e:"If we all planted … it would = druhý kondicionál."},
+{a:["that","which"],e:"one that anyone can take."}]},
+
+{id:"gap-years",title:"A year out",
+text:"Taking a gap year between school and university used to be seen {} a luxury for the wealthy. Today, it is becoming increasingly common among students from all backgrounds. Some spend the year working to save money, {} others travel or volunteer abroad. Supporters argue that a year out gives young people time to mature and to work {} what they really want to study. Students who take one are often more motivated when they {} start university. {} the other hand, there is a risk that some will lose the habit of studying altogether. A gap year with no plan is unlikely to be of much benefit, {} one spent gaining new skills can be invaluable. {} any rate, it is a decision that should be made carefully, ideally after talking it {} with parents and teachers.",
+gaps:[
+{a:["as"],e:"be seen as."},
+{a:["while","whereas","whilst"],e:"Protiklad: zatímco."},
+{a:["out"],e:"work out = zjistit, přijít na."},
+{a:["do","finally","eventually"],e:"when they do start = důraz pomocí do."},
+{a:["on"],e:"On the other hand."},
+{a:["whereas","while","whilst"],e:"Protiklad dvou vět."},
+{a:["at"],e:"At any rate = každopádně."},
+{a:["over","through"],e:"talk sth over / through = probrat."}]},
+
+{id:"voynich",title:"The book no one can read",
+text:"The Voynich manuscript is often described as the most mysterious book in the world. Written in a script that nobody has {} been able to read, and filled with drawings of strange plants, it has puzzled experts ever {} it was rediscovered in 1912. Linguists, codebreakers and computers have all tried to decipher it, but so {} no one has succeeded. Some believe it is written in a lost language; {} are convinced it is simply an elaborate hoax. Carbon dating has shown that the pages date {} to the early fifteenth century. {} it ever be decoded, it could change our understanding of medieval science. Until then, it remains a puzzle that fascinates anyone {} sets eyes on it. Few books have generated {} much debate while saying so little.",
+gaps:[
+{a:["ever"],e:"nobody has ever = nikdo nikdy."},
+{a:["since"],e:"ever since = od té doby, co."},
+{a:["far"],e:"so far = zatím."},
+{a:["others"],e:"some … others."},
+{a:["back"],e:"date back to."},
+{a:["should"],e:"Should it ever be decoded = pokud by někdy byl rozluštěn."},
+{a:["who","that"],e:"anyone who."},
+{a:["so"],e:"so much debate."}]},
+
+{id:"night-trains",title:"Sleeping across Europe",
+text:"For years, night trains seemed to be a thing of the past. Budget airlines could get passengers across Europe in a {} of the time, and many sleeper services were cut. Now, however, they are making {} comeback. Concern for the environment is one reason: a journey by train produces far {} emissions than the same journey by plane. But there is also something romantic {} falling asleep in one country and waking up in another. Demand is so high that tickets often sell out weeks in advance. That is not to say that the night train is without {} problems. Prices can be high, and delays are not uncommon. {} all that, passengers seem willing to put up {} the occasional inconvenience. As one traveller put {}, 'The journey is part of the holiday.'",
+gaps:[
+{a:["fraction"],e:"in a fraction of the time = za zlomek času."},
+{a:["a"],e:"make a comeback."},
+{a:["fewer","less","lower"],e:"far fewer emissions."},
+{a:["about"],e:"something romantic about."},
+{a:["its"],e:"its problems."},
+{a:["for","despite"],e:"For all that = navzdory tomu všemu."},
+{a:["with"],e:"put up with."},
+{a:["it"],e:"as sb put it."}]},
+
+{id:"songs-memory",title:"Why songs stick",
+text:"Most of us can remember the words of songs we have not heard {} years, {} we struggle to recall what we had for lunch yesterday. Why should this {} so? Part of the answer lies in rhythm and rhyme, {} act as memory aids by limiting the number of words that could fit. Repetition plays a role too: a chorus is heard again and again. Music is also closely linked to emotion, and we tend to remember events {} made us feel something. {} is more, songs are often tied to particular moments in our lives, such as a first concert. Hearing them again can bring {} memories with remarkable clarity. Researchers are now exploring {} music could help people with memory loss.",
+gaps:[
+{a:["for","in"],e:"for years / in years (po záporu)."},
+{a:["yet","but"],e:"Protiklad."},
+{a:["be"],e:"Why should this be so?"},
+{a:["which"],e:"Po čárce which."},
+{a:["that","which"],e:"events that made us feel."},
+{a:["what"],e:"What is more = navíc."},
+{a:["back"],e:"bring back memories."},
+{a:["how","whether"],e:"explore how / whether."}]}
+);
+
+window.CAE_TEXTS.p3.push(
+{id:"laughter",title:"The science of laughter",
+text:"Laughter is one of the most {} forms of human communication. Babies laugh long before they can speak, and the sound is {} recognisable across cultures. Interestingly, most laughter has little to do with jokes; it is a social signal that shows {} and builds trust. Laughter is also highly {}: we are far more likely to laugh when we are with others than when we are alone. Studies suggest it has real health benefits, including a {} in stress hormones and an increased {} of pain. Some hospitals even employ clowns to visit children's wards, with {} results. Laughter may be good medicine – although it is no {} for proper treatment.",
+gaps:[
+{w:"UNIVERSE",a:["universal"],e:"universe → universal."},
+{w:"INSTANT",a:["instantly"],e:"Příslovce před přídavným jménem."},
+{w:"FRIEND",a:["friendliness","friendship"],e:"friend → friendly → friendliness."},
+{w:"INFECT",a:["infectious"],e:"infectious = nakažlivý."},
+{w:"REDUCE",a:["reduction"],e:"reduce → reduction."},
+{w:"TOLERATE",a:["tolerance"],e:"tolerance of pain."},
+{w:"ENCOURAGE",a:["encouraging"],e:"encouraging results = povzbudivé výsledky."},
+{w:"REPLACE",a:["replacement"],e:"no replacement for."}]},
+
+{id:"minimalism",title:"Living with less",
+text:"In recent years, a growing number of people have embraced minimalism, choosing to live with as few {} as possible. For some, it is a reaction against the {} of modern society; for others, it is simply a way of reducing stress. Supporters claim that owning less brings a sense of {} and allows them to focus on experiences rather than things. Critics point out that minimalism is often an option only for the {}: it is easy to give things away when you can {} afford to replace them. Moreover, the {} of minimalist homes all over social media has turned it into yet another trend. Whatever people's {}, the movement has made many of us more {} about what we buy.",
+gaps:[
+{w:"POSSESS",a:["possessions"],e:"possess → possession(s)."},
+{w:"MATERIAL",a:["materialism"],e:"materialism = konzumní materialismus."},
+{w:"FREE",a:["freedom"],e:"free → freedom."},
+{w:"AFFLUENCE",a:["affluent"],e:"the affluent = bohatí."},
+{w:"EASY",a:["easily"],e:"Příslovce k afford."},
+{w:"APPEAR",a:["appearance"],e:"appear → appearance."},
+{w:"MOTIVATE",a:["motivation","motivations","motives"],e:"motivate → motivation."},
+{w:"THOUGHT",a:["thoughtful"],e:"thoughtful = uvážlivý."}]},
+
+{id:"therapy-dogs",title:"Four-legged therapists",
+text:"Dogs are increasingly being used in hospitals, schools and care homes to help people cope with {}. Spending just a few minutes stroking a dog can lower blood pressure and produce a {} improvement in mood. In schools, reading aloud to a dog has been shown to boost children's {}, particularly among those who find reading {}. The dogs do not judge or correct, which makes them ideal {}. Not every dog is suited to the role, however. Therapy dogs must be calm, gentle and completely {}, and they undergo a careful {} before they are allowed to work. Their {}, too, receive training to make sure visits are safe for everyone.",
+gaps:[
+{w:"ANXIOUS",a:["anxiety"],e:"anxious → anxiety."},
+{w:"NOTICE",a:["noticeable"],e:"noticeable (zachované e)."},
+{w:"CONFIDENT",a:["confidence"],e:"confident → confidence."},
+{w:"STRESS",a:["stressful"],e:"stressful = stresující."},
+{w:"LISTEN",a:["listeners"],e:"Lidé / tvorové v množném čísle."},
+{w:"RELY",a:["reliable"],e:"rely → reliable."},
+{w:"ASSESS",a:["assessment"],e:"assess → assessment."},
+{w:"HANDLE",a:["handlers"],e:"handler = psovod."}]},
+
+{id:"light-pollution",title:"Where have the stars gone?",
+text:"For most of human history, people could look up and see thousands of stars. Today, a third of the world's population can no longer see the Milky Way, due to the {} use of artificial light. Light pollution is not merely a problem for {}. It disrupts the {} of birds, confuses insects and may even be {} to human health. Fortunately, the problem is easily {}. Simple measures, such as switching off {} lights and using lamps that point downwards, can make a {} difference. Several towns that have protected their darkness now attract visitors who come {} to see the stars.",
+gaps:[
+{w:"EXCESS",a:["excessive"],e:"excess → excessive."},
+{w:"ASTRONOMY",a:["astronomers"],e:"Lidé: astronomer(s)."},
+{w:"MIGRATE",a:["migration","migrations"],e:"migrate → migration."},
+{w:"HARM",a:["harmful"],e:"harmful to = škodlivý pro."},
+{w:"REVERSE",a:["reversible"],e:"reversible = vratný."},
+{w:"NECESSARY",a:["unnecessary"],e:"un-necessary."},
+{w:"DRAMA",a:["dramatic"],e:"make a dramatic difference."},
+{w:"SPECIFIC",a:["specifically"],e:"specifically = výslovně, kvůli."}]},
+
+{id:"esports",title:"Is gaming a sport?",
+text:"Not long ago, the idea that video gaming could be a {} career would have been laughed at. Today, e-sports tournaments fill huge stadiums, and the top players earn {} salaries. Millions of {} watch competitions online every week. Like traditional athletes, professional gamers follow strict training routines, and their reaction times are often {}. Some universities now even offer e-sports {}. Yet many people remain {} that gaming deserves to be called a sport, arguing that it lacks a {} element. Whether or not one agrees, its {} is impossible to ignore.",
+gaps:[
+{w:"PROFESSION",a:["professional"],e:"profession → professional."},
+{w:"SUBSTANCE",a:["substantial"],e:"substantial = značný."},
+{w:"VIEW",a:["viewers"],e:"view → viewer(s)."},
+{w:"ASTONISH",a:["astonishing"],e:"-ing popisuje věc."},
+{w:"SCHOLAR",a:["scholarships"],e:"scholarship = stipendium."},
+{w:"CONVINCE",a:["unconvinced"],e:"un-convinced."},
+{w:"PHYSICS",a:["physical"],e:"physical element."},
+{w:"POPULAR",a:["popularity"],e:"popular → popularity."}]},
+
+{id:"forest-schools",title:"Lessons in the woods",
+text:"Forest schools, in which children spend much of the day learning outside, are becoming {} popular. Lessons take place in all weathers, and children are encouraged to climb trees, build shelters and explore their {}. Supporters argue that such activities develop {} and teach children to assess risks for themselves. Teachers also report {} in concentration and behaviour. Parents, however, are sometimes {} worried about safety. Others question whether children receive {} teaching in subjects such as maths and reading. While the evidence remains {}, most experts agree that time spent in nature is {} for children's wellbeing.",
+gaps:[
+{w:"INCREASE",a:["increasingly"],e:"increasingly popular."},
+{w:"SURROUND",a:["surroundings"],e:"surroundings = okolí (vždy množné číslo)."},
+{w:"RESILIENT",a:["resilience"],e:"resilient → resilience = odolnost."},
+{w:"IMPROVE",a:["improvements"],e:"improvements in."},
+{w:"UNDERSTAND",a:["understandably"],e:"understandably = pochopitelně."},
+{w:"SUFFICE",a:["sufficient"],e:"suffice → sufficient."},
+{w:"CONCLUDE",a:["inconclusive"],e:"inconclusive = neprůkazný."},
+{w:"BENEFIT",a:["beneficial"],e:"beneficial for."}]},
+
+{id:"fake-reviews",title:"Can you trust online reviews?",
+text:"Before buying a product or booking a hotel, most of us check online reviews. But how {} are they? Studies suggest that many reviews are written by people who have never used the product at all. Some companies pay for {} reviews of their own goods, while others post {} comments about their {}. Spotting fake reviews is not always easy, but there are some {} signs, such as an {} high number of five-star ratings posted within a few days. Many countries have now made the practice {}. Until it disappears completely, consumers are advised to read reviews with a {} degree of scepticism.",
+gaps:[
+{w:"TRUST",a:["trustworthy","trusted"],e:"trustworthy = důvěryhodný."},
+{w:"FAVOUR",a:["favourable","favorable"],e:"favourable = příznivý."},
+{w:"NEGATE",a:["negative"],e:"negate → negative."},
+{w:"COMPETE",a:["competitors"],e:"competitors = konkurenti."},
+{w:"TELL",a:["telltale","tell-tale"],e:"telltale signs = prozrazující znaky."},
+{w:"USUAL",a:["unusually"],e:"Příslovce před high."},
+{w:"LEGAL",a:["illegal"],e:"il-legal."},
+{w:"HEALTH",a:["healthy"],e:"a healthy degree of scepticism = zdravá míra skepse."}]},
+
+{id:"adult-music",title:"Never too late to play",
+text:"Many adults regret giving up music lessons as children, believing it is too late to start again. Yet research suggests that learning an instrument later in life is far from {}. Playing music requires {}, coordination and memory, and regular practice appears to keep the brain {}. Adult learners also have certain {}: they tend to be more {} and better able to understand theory. Progress may be slower than for children, and some find it {} to play in front of others. However, with online lessons now {} available, there has never been a better time to take the plunge. The {} of finally mastering a favourite piece is hard to beat.",
+gaps:[
+{w:"POINT",a:["pointless"],e:"point → pointless."},
+{w:"CONCENTRATE",a:["concentration"],e:"concentrate → concentration."},
+{w:"ACT",a:["active"],e:"keep the brain active."},
+{w:"STRONG",a:["strengths"],e:"strong → strength(s)."},
+{w:"DISCIPLINE",a:["disciplined"],e:"disciplined = ukázněný."},
+{w:"EMBARRASS",a:["embarrassing"],e:"-ing = trapné (situace)."},
+{w:"WIDE",a:["widely"],e:"widely available."},
+{w:"SATISFY",a:["satisfaction"],e:"satisfy → satisfaction."}]}
+);
